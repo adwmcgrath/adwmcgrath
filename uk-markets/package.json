@@ -1,0 +1,15 @@
+{
+  "name": "uk-markets-dashboard",
+  "version": "1.0.0",
+  "description": "Local dashboard for UK market data — gilt yields, FTSE indices and sterling FX. Zero runtime dependencies.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true,
+  "license": "MIT"
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UK Markets — Gilts, Indices & FX</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🇬🇧</text></svg>"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="flag">🇬🇧</span>
+        <div>
+          <h1>UK Markets</h1>
+          <p class="sub">Gilt yields · FTSE indices · Sterling FX</p>
+        </div>
+      </div>
+      <div class="status">
+        <span id="dataMode" class="badge">…</span>
+        <span id="asOf" class="asof"></span>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+    </header>
+
+    <main id="app">
+      <section class="grid">
+        <article class="card span-2" id="card-curve">
+          <h2>Gilt yield curve</h2>
+          <div id="yieldCurve" class="chart"></div>
+          <div id="giltTable" class="ladder"></div>
+        </article>
+
+        <article class="card span-2" id="card-trend">
+          <h2>10Y gilt yield — 90 days</h2>
+          <div id="giltTrend" class="chart"></div>
+        </article>
+
+        <article class="card" id="card-indices">
+          <h2>Equity indices</h2>
+          <div id="indices" class="rows"></div>
+        </article>
+
+        <article class="card" id="card-fx">
+          <h2>Sterling FX</h2>
+          <div id="fx" class="rows"></div>
+        </article>
+
+        <article class="card" id="card-rate">
+          <h2>Bank Rate</h2>
+          <div id="bankRate" class="bigstat"></div>
+        </article>
+      </section>
+
+      <section class="card sources" id="card-sources">
+        <h2>Data sources</h2>
+        <ul id="sources"></ul>
+        <p class="disclaimer">
+          Free, no-key sources (Stooq, Frankfurter/ECB). Data may be delayed and
+          is for information only — not investment advice.
+        </p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span id="footMsg"></span>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
